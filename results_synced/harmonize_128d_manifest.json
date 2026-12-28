@@ -1,0 +1,265 @@
+{
+  "created_at": "2026-11-27T07:34:21+0800",
+  "elapsed_sec": 187.91,
+  "basis_train_only": {
+    "source": "cpg0016_U2OS_balanced_3modality_split_train_ONLY",
+    "weights": "1/3 CRISPR + 1/3 ORF + 1/3 Compound",
+    "texture_angle_collapsed": true,
+    "tier1_vs_tier2_transform_note": "Tier-2 broad/JUMP/RxRx3 tables are linear plate-MAD z-scores; Tier-1 single-cell applies log1p/log_ctrl prior to Soft-MAD.",
+    "crispr_train_n": 5616,
+    "crispr_train_sha256": "6e73ce241492fa8299b7a13cadb0fe474e0fe1bf2cccb4994053f8d810220deb",
+    "orf_train_n": 8414,
+    "orf_train_sha256": "94b7f56f4eb2766d2b2b79f142c4a88e61fcfca48904e7400700333c278dfc86",
+    "compound_train_sample_n": 10000,
+    "compound_train_sha256": "14d23e4e9e9810ff6fe8a20462f826957c7d0b37bea01b505766dd27cd6e3cd3"
+  },
+  "cohorts": {
+    "cpg0016_crispr": {
+      "n_rows": 7944,
+      "block_cov": {
+        "nuc": {
+          "obs_raw_cols": 38,
+          "identifiable_pcs": 29,
+          "total_pcs": 29
+        },
+        "mito": {
+          "obs_raw_cols": 88,
+          "identifiable_pcs": 27,
+          "total_pcs": 27
+        },
+        "er": {
+          "obs_raw_cols": 96,
+          "identifiable_pcs": 16,
+          "total_pcs": 16
+        },
+        "rna": {
+          "obs_raw_cols": 96,
+          "identifiable_pcs": 16,
+          "total_pcs": 16
+        },
+        "agp": {
+          "obs_raw_cols": 103,
+          "identifiable_pcs": 16,
+          "total_pcs": 16
+        },
+        "cell_shape": {
+          "obs_raw_cols": 25,
+          "identifiable_pcs": 8,
+          "total_pcs": 8
+        }
+      }
+    },
+    "cpg0016_orf": {
+      "n_rows": 12029,
+      "block_cov": {
+        "nuc": {
+          "obs_raw_cols": 38,
+          "identifiable_pcs": 29,
+          "total_pcs": 29
+        },
+        "mito": {
+          "obs_raw_cols": 88,
+          "identifiable_pcs": 27,
+          "total_pcs": 27
+        },
+        "er": {
+          "obs_raw_cols": 96,
+          "identifiable_pcs": 16,
+          "total_pcs": 16
+        },
+        "rna": {
+          "obs_raw_cols": 96,
+          "identifiable_pcs": 16,
+          "total_pcs": 16
+        },
+        "agp": {
+          "obs_raw_cols": 103,
+          "identifiable_pcs": 16,
+          "total_pcs": 16
+        },
+        "cell_shape": {
+          "obs_raw_cols": 25,
+          "identifiable_pcs": 8,
+          "total_pcs": 8
+        }
+      }
+    },
+    "cpg0016_compound": {
+      "n_rows": 118698,
+      "multisource_rows": 426531
+    },
+    "cell_health": {
+      "n_rows": 357,
+      "resolved_summary_slots": {
+        "120": "vb_num_live_cells",
+        "121": "vb_percent_dead",
+        "122": "cc_cc_g2",
+        "123": "cc_all_high_h2ax"
+      },
+      "block_cov": {
+        "nuc": {
+          "obs_raw_cols": 19,
+          "identifiable_pcs": 1,
+          "total_pcs": 29
+        },
+        "mito": {
+          "obs_raw_cols": 28,
+          "identifiable_pcs": 1,
+          "total_pcs": 27
+        },
+        "er": {
+          "obs_raw_cols": 43,
+          "identifiable_pcs": 5,
+          "total_pcs": 16
+        },
+        "rna": {
+          "obs_raw_cols": 36,
+          "identifiable_pcs": 2,
+          "total_pcs": 16
+        },
+        "agp": {
+          "obs_raw_cols": 50,
+          "identifiable_pcs": 7,
+          "total_pcs": 16
+        },
+        "cell_shape": {
+          "obs_raw_cols": 7,
+          "identifiable_pcs": 3,
+          "total_pcs": 8
+        }
+      }
+    },
+    "lincs_a549": {
+      "n_rows": 8562,
+      "raw_rows": 10752,
+      "non_ctrl_match_rate": 0.7827,
+      "median_nz_dose_uM": 1.1111,
+      "block_cov": {
+        "nuc": {
+          "obs_raw_cols": 35,
+          "identifiable_pcs": 24,
+          "total_pcs": 29
+        },
+        "mito": {
+          "obs_raw_cols": 78,
+          "identifiable_pcs": 25,
+          "total_pcs": 27
+        },
+        "er": {
+          "obs_raw_cols": 81,
+          "identifiable_pcs": 15,
+          "total_pcs": 16
+        },
+        "rna": {
+          "obs_raw_cols": 81,
+          "identifiable_pcs": 16,
+          "total_pcs": 16
+        },
+        "agp": {
+          "obs_raw_cols": 77,
+          "identifiable_pcs": 14,
+          "total_pcs": 16
+        },
+        "cell_shape": {
+          "obs_raw_cols": 25,
+          "identifiable_pcs": 8,
+          "total_pcs": 8
+        }
+      }
+    },
+    "rxrx3_huvec_crispr": {
+      "n_rows": 734,
+      "openphenom_rows": 734,
+      "block_cov": {
+        "nuc": {
+          "obs_raw_cols": 20,
+          "identifiable_pcs": 5,
+          "total_pcs": 29
+        },
+        "mito": {
+          "obs_raw_cols": 42,
+          "identifiable_pcs": 2,
+          "total_pcs": 27
+        },
+        "er": {
+          "obs_raw_cols": 48,
+          "identifiable_pcs": 6,
+          "total_pcs": 16
+        },
+        "rna": {
+          "obs_raw_cols": 48,
+          "identifiable_pcs": 4,
+          "total_pcs": 16
+        },
+        "agp": {
+          "obs_raw_cols": 48,
+          "identifiable_pcs": 3,
+          "total_pcs": 16
+        },
+        "cell_shape": {
+          "obs_raw_cols": 24,
+          "identifiable_pcs": 8,
+          "total_pcs": 8
+        }
+      },
+      "u2os_vs_huvec_anchor_spearman": {
+        "NucArea": {
+          "spearman_r": 0.1313,
+          "p": 0.0018725683910068385
+        },
+        "NucEcc": {
+          "spearman_r": 0.0282,
+          "p": 0.5064327422898858
+        },
+        "NucSol": {
+          "spearman_r": 0.2833,
+          "p": 8.959504327285971e-12
+        },
+        "PeriMito": {
+          "spearman_r": 0.0549,
+          "p": 0.19508865175601556
+        }
+      }
+    },
+    "rxrx3_huvec_compound": {
+      "n_rows": 13083,
+      "openphenom_rows": 13084,
+      "total_unique_smiles": 1674,
+      "standardized_smiles": 1674,
+      "in_split_rows": 12939,
+      "external_huvec_unseen_rows": 144,
+      "median_nz_dose_uM": 0.25
+    },
+    "rxrx3_plate_norm_stats": {
+      "cp": {
+        "crispr_plates_local_full": 0,
+        "crispr_plates_local_med_exp_mad": 1570,
+        "crispr_plates_exp_only": 13,
+        "crispr_plates_global_fallback": 0,
+        "compound_plates_local_full": 154,
+        "compound_plates_local_med_exp_mad": 0,
+        "compound_plates_exp_only": 0,
+        "compound_plates_global_fallback": 0
+      },
+      "openphenom": {
+        "crispr_plates_local_full": 0,
+        "crispr_plates_local_med_exp_mad": 1571,
+        "crispr_plates_exp_only": 13,
+        "crispr_plates_global_fallback": 0,
+        "compound_plates_local_full": 160,
+        "compound_plates_local_med_exp_mad": 0,
+        "compound_plates_exp_only": 0,
+        "compound_plates_global_fallback": 0
+      }
+    }
+  },
+  "lyso_slot_124_127_verified_runtime": {
+    "cpg0016_crispr": true,
+    "cpg0016_orf": true,
+    "cpg0016_compound": true,
+    "cell_health": true,
+    "lincs_a549": true,
+    "rxrx3_huvec_crispr": true,
+    "rxrx3_huvec_compound": true
+  }
+}

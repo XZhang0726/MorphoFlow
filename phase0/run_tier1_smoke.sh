@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+DATA_ROOT="${MORPHOFLOW_DATA_ROOT:-./data}"
+if [[ "${DATA_ROOT}" != /* ]]; then
+  DATA_ROOT="$(pwd)/${DATA_ROOT#./}"
+fi
+PYTHON_BIN="${PYTHON_BIN:-python}"
+REG="${REPO_ROOT}/configs/dataset_registry.yaml"
+GATES="${REPO_ROOT}/configs/go_nogo_gates.yaml"
+
+export MORPHOFLOW_DATA_ROOT="${DATA_ROOT}"
+
+echo "=== [$(date -u +"%Y-%m-%dT%H:%M:%SZ")] Tier-1 Real 3-Plate Single-Cell Smoke + Full Phase 0 Verification START ==="
+echo "PID: $$ | PPID: $PPID | DATA_ROOT: ${DATA_ROOT}"
+
+echo "--- STEP C: Real 3-Plate Single-Cell SQLite Streaming Smoke (1 LINCS A549 + 1 CPJUMP1 A549 + 1 CPJUMP1 U2OS) ---"
+"${PYTHON_BIN}" -u "${REPO_ROOT}/phase0/run_tier1_stage1a.py" --registry-yaml "${REG}" --gates-yaml "${GATES}" --smoke-only --workers 2
+
+echo "--- STEP D: Automated Phase 0 Full Verification (verify_phase0_data.py --require-splits) ---"
+"${PYTHON_BIN}" -u "${REPO_ROOT}/phase0/verify_phase0_data.py" \
+  --data-root "${DATA_ROOT}" \
+  --gates-yaml "${GATES}" \
+  --registry-yaml "${REG}" \
+  --out-json "${DATA_ROOT}/manifests/phase0_verify_report.json" \
+  --require-splits
+
+echo "=== [$(date -u +"%Y-%m-%dT%H:%M:%SZ")] Tier-1 Real 3-Plate Smoke + Full Phase 0 Verification COMPLETE ==="

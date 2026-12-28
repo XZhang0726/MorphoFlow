@@ -1,0 +1,85 @@
+# MorphoFlow-Pre — Pre-Specified Hard Quantitative Go/No-Go Acceptance Gates (Phases 0-5)
+# Enforced automatically by verification scripts before any phase transition.
+
+phase0:
+  gate_0_1_zero_leakage:
+    max_inchikey14_overlap: 0
+    max_murcko_scaffold_overlap: 0
+    max_depmap_quarantined_line_count: 0
+    max_l1000_features_in_pre_branch: 0
+    max_test_plate_perturbed_in_norm: 0
+    max_edge_well_abs_corr: 0.05
+  gate_0_2_harmonization:
+    min_presphering_area_perimeter_r: 0.85
+    min_cross_dataset_posctrl_r: 0.50
+    min_matched_cp_features: 150
+    max_abs_softmad_z: 8.5
+    lyso_nan_fraction_in_cp: 1.0
+  gate_0_3_replicate_ceiling:
+    min_active_replicate_mse_skill: 0.30
+    min_active_replicate_cosine: 0.40
+    min_single_endpoint_ceiling: 0.10
+  gate_0_4_ipsc_density_audit:
+    min_matched_wt_cells: 250
+    min_matched_mut_cells: 250
+    max_local_crowding_smd: 0.15
+    legacy_w1_parity_tol: 0.005
+  gate_0_5_gse309480_power:
+    min_non_sex_degs_fdr010_lfc05: 50
+    min_l1000_landmark_overlap: 20
+
+phase1:
+  gate_1_1_mean_non_inferiority:
+    max_mean_mse_skill_drop_vs_best_baseline: 0.01
+  gate_1_2_distributional_win_vs_meanshift:
+    min_sinkhorn_rel_reduction: 0.10
+    min_energy_dist_rel_reduction: 0.10
+    max_bootstrap_p: 0.01
+  gate_1_3_nonlinear_win_vs_bures_ot:
+    min_rel_error_reduction: 0.05
+    min_winning_criteria_of_3: 2
+    max_bootstrap_p: 0.05
+
+phase2:
+  gate_2_1_loco_superiority:
+    min_mse_skill_gain: 0.03
+    min_passing_loco_tracks: 3
+    max_bootstrap_p: 0.05
+  gate_2_2_rxrx3_huvec_conservation:
+    min_mantel_spearman: 0.20
+    max_mantel_p: 0.001
+    min_moa_map_gain_over_cytotox: 0.05
+  gate_2_3_conformal_calibration:
+    in_domain_90_cov_range: [0.87, 0.95]
+    min_loco_90_cov: 0.82
+    min_undercoverage_reduction_vs_naive: 0.50
+    min_err_unc_spearman: 0.25
+    min_abstention_25_error_drop: 0.15
+
+phase3:
+  gate_3_1_multimodal_scaling:
+    min_c1_scaffold_gain: 0.05
+    min_c2_unseen_target_gain: 0.03
+    min_cell_health_logo_mse_skill: 0.15
+    min_cell_health_ci_lower: 0.05
+  gate_3_2_compartment_gating:
+    min_gating_gain_over_concat_and_ensemble: 0.02
+    max_gate_diff_perm_p: 0.01
+  gate_3_3_viable_cytotox_residualized:
+    viable_rel_count_threshold: 0.75
+    min_viable_mse_skill: 0.05
+    min_viable_residual_cosine: 0.15
+    max_perm_p: 0.001
+
+phase4:
+  gate_4_1_density_stability:
+    min_top20_spearman: 0.75
+    min_top20_overlap: 0.60
+  gate_4_2_safety_guardrails:
+    min_pred_rel_cell_count: 0.80
+    min_area_delta_w1: -0.05
+    require_cad_phospholipidosis_filter: true
+    require_lyso_nan: true
+  gate_4_3_cmap_validation:
+    max_matched_null_p: 0.05
+    min_odds_ratio: 1.8

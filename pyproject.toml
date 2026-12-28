@@ -1,0 +1,108 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "morphoflow-pre"
+version = "1.0.0"
+description = "Air-gapped multimodal flow matching and split conformal framework for single-cell perturbation transport and cross-lineage hypothesis prioritization in NLRP7-mutant iPSCs"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+  {name = "Xiao Zhang"},
+]
+keywords = [
+  "virtual-cell",
+  "flow-matching",
+  "optimal-transport",
+  "cell-painting",
+  "single-cell",
+  "conformal-prediction",
+  "ipsc",
+  "nlrp7",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = [
+  "torch>=2.1",
+  "numpy>=1.24",
+  "scipy>=1.11",
+  "pandas>=2.0",
+  "pyarrow>=14.0",
+  "scikit-learn>=1.3",
+  "pyyaml>=6.0",
+  "matplotlib>=3.8",
+  "openpyxl>=3.1",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.4",
+  "ruff>=0.4",
+  "rdkit",
+]
+chemistry = [
+  "rdkit",
+  "transformers",
+]
+imaging = [
+  "cellpose",
+  "tifffile",
+  "scikit-image",
+  "opencv-python-headless",
+]
+all = [
+  "pytest>=7.4",
+  "ruff>=0.4",
+  "rdkit",
+  "transformers",
+  "cellpose",
+  "tifffile",
+  "scikit-image",
+  "opencv-python-headless",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = [
+  "models*",
+  "baselines*",
+  "metrics*",
+  "phase0*",
+  "phase1*",
+  "phase2*",
+  "phase4*",
+]
+exclude = [
+  "tests*",
+  "examples*",
+  "paper*",
+  "results_synced*",
+  "docs*",
+  "configs*",
+  "data*",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+addopts = "-ra --strict-markers"
+markers = [
+  "requires_data: marks tests requiring the external MORPHOFLOW_DATA_ROOT corpus",
+  "requires_chemistry: marks tests requiring optional RDKit/Transformers packages",
+]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"

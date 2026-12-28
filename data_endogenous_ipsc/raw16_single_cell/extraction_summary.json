@@ -1,0 +1,339 @@
+{
+  "created_at": "2026-11-27T19:29:23+0800",
+  "zip_path": "./data/raw_hca_microscopy.zip",
+  "device": "mps",
+  "cellpose_model": "cpsam_v2",
+  "max_fovs_per_well": null,
+  "c_env_computed_pre_qc_non_debris": true,
+  "plates": {
+    "20250618_P34_MitoLyso": {
+      "status": "extracted",
+      "parquet": "./data_endogenous_ipsc/raw16_single_cell/20250618_P34_MitoLyso.parquet",
+      "um_per_px": 0.709,
+      "channel_metadata_xml": {
+        "w1": {
+          "um_per_px": 0.709,
+          "calib_parsed_from_xml": true,
+          "illum": "DAPI",
+          "wavelength_nm": 447.0
+        },
+        "w2": {
+          "um_per_px": 0.709,
+          "calib_parsed_from_xml": true,
+          "illum": "FITC",
+          "wavelength_nm": 536.0
+        },
+        "verified": true,
+        "w3": {
+          "um_per_px": 0.709,
+          "calib_parsed_from_xml": true,
+          "illum": "Texas Red",
+          "wavelength_nm": 624.0
+        }
+      },
+      "n_fov_total": 146,
+      "n_incomplete_fovs_dropped": 0,
+      "fov_wt": 68,
+      "fov_r693q": 73,
+      "raw_wt": 4486,
+      "raw_r693q": 58985,
+      "n_wt": 1024,
+      "n_r693q": 32089,
+      "retention_wt": 0.2283,
+      "retention_r693q": 0.544,
+      "elapsed_sec": 323.25
+    },
+    "20250605_P3_Mito": {
+      "status": "extracted",
+      "parquet": "./data_endogenous_ipsc/raw16_single_cell/20250605_P3_Mito.parquet",
+      "um_per_px": 0.709,
+      "channel_metadata_xml": {
+        "w1": {
+          "um_per_px": 0.709,
+          "calib_parsed_from_xml": true,
+          "illum": "DAPI",
+          "wavelength_nm": 447.0
+        },
+        "w2": {
+          "um_per_px": 0.709,
+          "calib_parsed_from_xml": true,
+          "illum": "FITC",
+          "wavelength_nm": 536.0
+        },
+        "verified": true
+      },
+      "n_fov_total": 50,
+      "n_incomplete_fovs_dropped": 0,
+      "fov_wt": 25,
+      "fov_r693q": 25,
+      "raw_wt": 17635,
+      "raw_r693q": 14286,
+      "n_wt": 15728,
+      "n_r693q": 12134,
+      "retention_wt": 0.8919,
+      "retention_r693q": 0.8494,
+      "elapsed_sec": 101.42
+    },
+    "20250605_P4_Lyso": {
+      "status": "extracted",
+      "parquet": "./data_endogenous_ipsc/raw16_single_cell/20250605_P4_Lyso.parquet",
+      "um_per_px": 0.709,
+      "channel_metadata_xml": {
+        "w1": {
+          "um_per_px": 0.709,
+          "calib_parsed_from_xml": true,
+          "illum": "DAPI",
+          "wavelength_nm": 447.0
+        },
+        "w2": {
+          "um_per_px": 0.709,
+          "calib_parsed_from_xml": true,
+          "illum": "Texas Red",
+          "wavelength_nm": 624.0
+        },
+        "verified": true
+      },
+      "n_fov_total": 50,
+      "n_incomplete_fovs_dropped": 0,
+      "fov_wt": 25,
+      "fov_r693q": 25,
+      "raw_wt": 17663,
+      "raw_r693q": 22581,
+      "n_wt": 15245,
+      "n_r693q": 19918,
+      "retention_wt": 0.8631,
+      "retention_r693q": 0.8821,
+      "elapsed_sec": 104.2
+    },
+    "20250605_P6_JC1": {
+      "status": "extracted",
+      "parquet": "./data_endogenous_ipsc/raw16_single_cell/20250605_P6_JC1.parquet",
+      "um_per_px": 0.709,
+      "channel_metadata_xml": {
+        "w1": {
+          "um_per_px": 0.709,
+          "calib_parsed_from_xml": true,
+          "illum": "DAPI",
+          "wavelength_nm": 447.0
+        },
+        "w2": {
+          "um_per_px": 0.709,
+          "calib_parsed_from_xml": true,
+          "illum": "Cy3",
+          "wavelength_nm": 593.0
+        },
+        "verified": true,
+        "w3": {
+          "um_per_px": 0.709,
+          "calib_parsed_from_xml": true,
+          "illum": "FITC",
+          "wavelength_nm": 536.0
+        }
+      },
+      "n_fov_total": 50,
+      "n_incomplete_fovs_dropped": 0,
+      "fov_wt": 25,
+      "fov_r693q": 25,
+      "raw_wt": 24060,
+      "raw_r693q": 17738,
+      "n_wt": 21246,
+      "n_r693q": 15597,
+      "retention_wt": 0.883,
+      "retention_r693q": 0.8793,
+      "elapsed_sec": 120.64
+    },
+    "20250605_P5_JC1_CCCP": {
+      "status": "extracted",
+      "parquet": "./data_endogenous_ipsc/raw16_single_cell/20250605_P5_JC1_CCCP.parquet",
+      "um_per_px": 0.709,
+      "channel_metadata_xml": {
+        "w1": {
+          "um_per_px": 0.709,
+          "calib_parsed_from_xml": true,
+          "illum": "DAPI",
+          "wavelength_nm": 447.0
+        },
+        "w2": {
+          "um_per_px": 0.709,
+          "calib_parsed_from_xml": true,
+          "illum": "Cy3",
+          "wavelength_nm": 593.0
+        },
+        "verified": true,
+        "w3": {
+          "um_per_px": 0.709,
+          "calib_parsed_from_xml": true,
+          "illum": "FITC",
+          "wavelength_nm": 536.0
+        }
+      },
+      "n_fov_total": 50,
+      "n_incomplete_fovs_dropped": 0,
+      "fov_wt": 25,
+      "fov_r693q": 25,
+      "raw_wt": 15435,
+      "raw_r693q": 20704,
+      "n_wt": 13290,
+      "n_r693q": 18123,
+      "retention_wt": 0.861,
+      "retention_r693q": 0.8753,
+      "elapsed_sec": 117.71
+    },
+    "20250605_P2_TMRM": {
+      "status": "extracted",
+      "parquet": "./data_endogenous_ipsc/raw16_single_cell/20250605_P2_TMRM.parquet",
+      "um_per_px": 0.709,
+      "channel_metadata_xml": {
+        "w1": {
+          "um_per_px": 0.709,
+          "calib_parsed_from_xml": true,
+          "illum": "DAPI",
+          "wavelength_nm": 447.0
+        },
+        "w2": {
+          "um_per_px": 0.709,
+          "calib_parsed_from_xml": true,
+          "illum": "Cy3",
+          "wavelength_nm": 593.0
+        },
+        "verified": true
+      },
+      "n_fov_total": 50,
+      "n_incomplete_fovs_dropped": 0,
+      "fov_wt": 25,
+      "fov_r693q": 25,
+      "raw_wt": 21462,
+      "raw_r693q": 14045,
+      "n_wt": 18738,
+      "n_r693q": 12278,
+      "retention_wt": 0.8731,
+      "retention_r693q": 0.8742,
+      "elapsed_sec": 102.34
+    },
+    "20250613_P21_Calcein": {
+      "status": "extracted",
+      "parquet": "./data_endogenous_ipsc/raw16_single_cell/20250613_P21_Calcein.parquet",
+      "um_per_px": 0.709,
+      "channel_metadata_xml": {
+        "w1": {
+          "um_per_px": 0.709,
+          "calib_parsed_from_xml": true,
+          "illum": "DAPI",
+          "wavelength_nm": 447.0
+        },
+        "w2": {
+          "um_per_px": 0.709,
+          "calib_parsed_from_xml": true,
+          "illum": "FITC",
+          "wavelength_nm": 536.0
+        },
+        "verified": true
+      },
+      "n_fov_total": 204,
+      "n_incomplete_fovs_dropped": 0,
+      "fov_wt": 102,
+      "fov_r693q": 102,
+      "raw_wt": 174826,
+      "raw_r693q": 74119,
+      "n_wt": 141644,
+      "n_r693q": 62920,
+      "retention_wt": 0.8102,
+      "retention_r693q": 0.8489,
+      "elapsed_sec": 448.83
+    },
+    "20250613_P22_MitoSOX": {
+      "status": "extracted",
+      "parquet": "./data_endogenous_ipsc/raw16_single_cell/20250613_P22_MitoSOX.parquet",
+      "um_per_px": 0.709,
+      "channel_metadata_xml": {
+        "w1": {
+          "um_per_px": 0.709,
+          "calib_parsed_from_xml": true,
+          "illum": "DAPI",
+          "wavelength_nm": 447.0
+        },
+        "w2": {
+          "um_per_px": 0.709,
+          "calib_parsed_from_xml": true,
+          "illum": "Cy3",
+          "wavelength_nm": 593.0
+        },
+        "verified": true
+      },
+      "n_fov_total": 216,
+      "n_incomplete_fovs_dropped": 0,
+      "fov_wt": 108,
+      "fov_r693q": 108,
+      "raw_wt": 130292,
+      "raw_r693q": 72854,
+      "n_wt": 111232,
+      "n_r693q": 61013,
+      "retention_wt": 0.8537,
+      "retention_r693q": 0.8375,
+      "elapsed_sec": 466.56
+    },
+    "20250618_P35_Caspase3": {
+      "status": "extracted",
+      "parquet": "./data_endogenous_ipsc/raw16_single_cell/20250618_P35_Caspase3.parquet",
+      "um_per_px": 0.709,
+      "channel_metadata_xml": {
+        "w1": {
+          "um_per_px": 0.709,
+          "calib_parsed_from_xml": true,
+          "illum": "DAPI",
+          "wavelength_nm": 447.0
+        },
+        "w2": {
+          "um_per_px": 0.709,
+          "calib_parsed_from_xml": true,
+          "illum": "FITC",
+          "wavelength_nm": 536.0
+        },
+        "verified": true
+      },
+      "n_fov_total": 146,
+      "n_incomplete_fovs_dropped": 0,
+      "fov_wt": 73,
+      "fov_r693q": 73,
+      "raw_wt": 9832,
+      "raw_r693q": 25583,
+      "n_wt": 6079,
+      "n_r693q": 18337,
+      "retention_wt": 0.6183,
+      "retention_r693q": 0.7168,
+      "elapsed_sec": 271.01
+    },
+    "20250618_P33_EdU": {
+      "status": "extracted",
+      "parquet": "./data_endogenous_ipsc/raw16_single_cell/20250618_P33_EdU.parquet",
+      "um_per_px": 0.709,
+      "channel_metadata_xml": {
+        "w1": {
+          "um_per_px": 0.709,
+          "calib_parsed_from_xml": true,
+          "illum": "DAPI",
+          "wavelength_nm": 447.0
+        },
+        "w2": {
+          "um_per_px": 0.709,
+          "calib_parsed_from_xml": true,
+          "illum": "Texas Red",
+          "wavelength_nm": 624.0
+        },
+        "verified": true
+      },
+      "n_fov_total": 158,
+      "n_incomplete_fovs_dropped": 0,
+      "fov_wt": 79,
+      "fov_r693q": 79,
+      "raw_wt": 2599,
+      "raw_r693q": 64440,
+      "n_wt": 1364,
+      "n_r693q": 47320,
+      "retention_wt": 0.5248,
+      "retention_r693q": 0.7343,
+      "elapsed_sec": 301.23
+    }
+  },
+  "total_elapsed_sec": 2358.05
+}

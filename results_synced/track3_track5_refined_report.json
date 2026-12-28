@@ -1,0 +1,63 @@
+{
+  "created_at": "2026-11-27T08:20:27+0800",
+  "elapsed_sec": 7.3,
+  "track3_clean_b3_ridge_ina549_test": {
+    "n_test": 1020,
+    "mse_skill": 0.1087
+  },
+  "track5_gate_2_3_refined": {
+    "in_domain_mondrian_winkler": {
+      "empirical_coverage": 0.8883720930232558,
+      "abstention_inf_rate": 0.0,
+      "mean_width": 1.0822736427313226,
+      "winkler_score": 1.5592800468008807
+    },
+    "in_domain_risk_coverage": {
+      "err_unc_spearman": 0.4656433524966762,
+      "err_unc_pval": 0.0,
+      "aurc": 0.5900491897392244,
+      "abstention_error_drop": 0.08652482033953701
+    },
+    "loco_naive_source_winkler": {
+      "empirical_coverage": 0.6141592920353982,
+      "abstention_inf_rate": 0.0,
+      "mean_width": 2.243839638157112,
+      "winkler_score": 8.478532866542787
+    },
+    "loco_zeroshot_cross_lineage_calibrated_winkler": {
+      "empirical_coverage": 0.16902654867256636,
+      "abstention_inf_rate": 0.0,
+      "mean_width": 1.2497241377572836,
+      "winkler_score": 20.40356658316094
+    },
+    "loco_zeroshot_undercoverage_reduction": -1.5573,
+    "loco_target_val_calibrated_winkler": {
+      "empirical_coverage": 0.8831858407079646,
+      "abstention_inf_rate": 0.0,
+      "mean_width": 3.689840297665067,
+      "winkler_score": 5.43326215064842
+    },
+    "loco_target_val_undercoverage_reduction": 0.9412,
+    "loco_risk_coverage": {
+      "err_unc_spearman": 0.16829215679992207,
+      "err_unc_pval": 1.258544160293032e-08,
+      "aurc": 1.5799285047690088,
+      "abstention_error_drop": 0.13000749799615718
+    },
+    "quantiles_90": {
+      "u2os_crispr": 16.6726,
+      "u2os_cmpd": 23.1342,
+      "u2os_pooled_naive": 22.7472,
+      "cross_lineage_a549_val": 41.5295,
+      "cross_lineage_huvec_val": 8.546
+    },
+    "gate_2_3_checks": {
+      "in_domain_cov_in_087_095": true,
+      "loco_zs_cov_ge_082": false,
+      "loco_tgt_cov_ge_082": true,
+      "undercov_red_zs_ge_50pct": false,
+      "undercov_red_tgt_ge_50pct": true,
+      "err_unc_rho_id_ge_025": true
+    }
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "schema_version": "2.2.0",
+  "description": "Harmonized Feature Schema for MorphoFlow-Pre (Channel-Orthogonalized 128D Physical-Prefix Space + Disjoint Physical Anchors + 10D Pure-Geometric c_env + 4D Raw Geometry)",
+  "latent_128d_layout": {
+    "total_dim": 128,
+    "compartments": {
+      "nuc": {
+        "slice": [0, 32],
+        "physical_anchors": {
+          "0": "anchor_nuclei_area",
+          "1": "anchor_nuclei_eccentricity",
+          "2": "anchor_nuclei_solidity"
+        },
+        "residual_pcs_slice": [3, 32],
+        "allowed_source_policy": "Nuclei_AreaShape_* and Nuclei_*_DNA* ONLY; strictly excludes cross-channel correlations involving AGP, ER, or RNA."
+      },
+      "mito": {
+        "slice": [32, 64],
+        "physical_anchors": {
+          "32": "anchor_mito_perinuclear",
+          "33": "anchor_mito_texture_contrast",
+          "34": "anchor_mito_texture_entropy",
+          "35": "sens_mito_radial_1of4",
+          "36": "sens_mito_radial_2of4"
+        },
+        "residual_pcs_slice": [37, 64],
+        "allowed_source_policy": "*_Mito* (and DNA_Mito correlation) ONLY; strictly excludes cross-channel correlations involving AGP, ER, or RNA."
+      },
+      "aux": {
+        "slice": [64, 128],
+        "sub_blocks": {
+          "er_pcs": {
+            "slice": [64, 80],
+            "policy": "Pure ER channel features (excludes AGP/RNA cross-correlations)."
+          },
+          "rna_pcs": {
+            "slice": [80, 96],
+            "policy": "Pure RNA channel features (excludes AGP cross-correlations)."
+          },
+          "agp_pcs": {
+            "slice": [96, 112],
+            "policy": "AGP channel and AGP-involving cross-channel correlations. Mask slice [96:112] = 0 on meta_anomaly == 'WGA'!"
+          },
+          "cell_shape_pcs": {
+            "slice": [112, 120],
+            "policy": "Channel-free Cells_AreaShape_* and Cytoplasm_AreaShape_* features."
+          },
+          "cell_health_summary": {
+            "slice": [120, 124],
+            "policy": "Cell Health endpoint slots (viability, apoptosis, G2/M, DNA damage); masked 0 when unobserved."
+          },
+          "ipsc_reserved": {
+            "slice": [124, 128],
+            "physical_anchors": {
+              "124": "anchor_lyso_perinuclear"
+            },
+            "policy": "STRICT_NAN_IN_ALL_NON_LYSO_COHORTS; mask=0 outside LysoTracker assays."
+          }
+        }
+      }
+    },
+    "core_4d_ipsc_indices": [0, 1, 2, 32],
+    "wga_masked_indices": [96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111],
+    "lyso_reserved_indices": [124, 125, 126, 127]
+  },
+  "physical_anchors": {
+    "anchor_nuclei_area": {
+      "compartment": "nuc",
+      "slot_index": 0,
+      "pre_transform": "log1p",
+      "cp_regex_priority": [
+        "^Nuclei_AreaShape_Area$"
+      ],
+      "observed_in_cp": true
+    },
+    "anchor_nuclei_eccentricity": {
+      "compartment": "nuc",
+      "slot_index": 1,
+      "pre_transform": "clip_unit",
+      "cp_regex_priority": [
+        "^Nuclei_AreaShape_Eccentricity$"
+      ],
+      "observed_in_cp": true
+    },
+    "anchor_nuclei_solidity": {
+      "compartment": "nuc",
+      "slot_index": 2,
+      "pre_transform": "clip_unit",
+      "cp_regex_priority": [
+        "^Nuclei_AreaShape_Solidity$"
+      ],
+      "observed_in_cp": true
+    },
+    "anchor_mito_perinuclear": {
+      "compartment": "mito",
+      "slot_index": 32,
+      "pre_transform": "log_ctrl",
+      "cp_regex_priority": [
+        "^Cytoplasm_Intensity_MeanIntensity_(Orig)?Mito$",
+        "^Cells_Intensity_MeanIntensity_(Orig)?Mito$"
+      ],
+      "perinuclear_radial_sensitivity": [
+        "^Cytoplasm_RadialDistribution_MeanFrac_(Orig)?Mito_1of4$",
+        "^Cytoplasm_RadialDistribution_MeanFrac_(Orig)?Mito_2of4$"
+      ],
+      "observed_in_cp": true
+    },
+    "anchor_mito_texture_contrast": {
+      "compartment": "mito",
+      "slot_index": 33,
+      "pre_transform": "asinh_ctrl",
+      "cp_regex_priority": [
+        "^Cytoplasm_Texture_Contrast_(Orig)?Mito_3_mean(?:_256)?$",
+        "^Cells_Texture_Contrast_(Orig)?Mito_3_mean(?:_256)?$",
+        "^Cytoplasm_Texture_Contrast_(Orig)?Mito_3_00(?:_256)?$",
+        "^Cells_Texture_Contrast_(Orig)?Mito_3_00(?:_256)?$"
+      ],
+      "observed_in_cp": true
+    },
+    "anchor_mito_texture_entropy": {
+      "compartment": "mito",
+      "slot_index": 34,
+      "pre_transform": "asinh_ctrl",
+      "cp_regex_priority": [
+        "^Cytoplasm_Texture_Entropy_(Orig)?Mito_3_mean(?:_256)?$",
+        "^Cells_Texture_Entropy_(Orig)?Mito_3_mean(?:_256)?$",
+        "^Cytoplasm_Texture_Entropy_(Orig)?Mito_3_00(?:_256)?$",
+        "^Cells_Texture_Entropy_(Orig)?Mito_3_00(?:_256)?$"
+      ],
+      "observed_in_cp": true
+    },
+    "anchor_lyso_perinuclear": {
+      "compartment": "aux_reserved",
+      "slot_index": 124,
+      "pre_transform": "log_ctrl",
+      "cp_regex_priority": [],
+      "observed_in_cp": false,
+      "policy": "STRICT_NAN_IN_ALL_NON_LYSO_COHORTS"
+    }
+  },
+  "raw_geom_context": [
+    "raw_geom_eccentricity",
+    "raw_geom_solidity",
+    "raw_geom_log_voronoi_over_nuc",
+    "raw_geom_nuc_area_um2_log"
+  ],
+  "microenvironment_c_env": [
+    "env_fov_density_mm2_log",
+    "env_knn_dist_1_um_log",
+    "env_knn_dist_5_um_log",
+    "env_knn_dist_10_um_log",
+    "env_local_density_r50_log",
+    "env_local_density_r150_log",
+    "env_voronoi_area_um2_log",
+    "env_nuclear_packing_frac",
+    "env_colony_edge_anisotropy",
+    "env_knn_dist_cv"
+  ],
+  "qc_spatial_columns": [
+    "qc_border_dist_um"
+  ],
+  "cp_core_selection": {
+    "areashape_metrics": [
+      "Area", "Perimeter", "Eccentricity", "Solidity", "Extent",
+      "FormFactor", "Compactness", "MajorAxisLength", "MinorAxisLength",
+      "MaxFeretDiameter", "MinFeretDiameter", "MeanRadius", "MedianRadius", "MaximumRadius"
+    ],
+    "intensity_metrics": [
+      "MeanIntensity", "MedianIntensity", "StdIntensity",
+      "UpperQuartileIntensity", "LowerQuartileIntensity", "IntegratedIntensity", "MeanIntensityEdge"
+    ],
+    "radial_metrics": ["MeanFrac", "FracAtD", "RadialCV"],
+    "granularity_max_scale": 8,
+    "texture_metrics": ["Contrast", "Entropy", "Correlation", "AngularSecondMoment", "InverseDifferenceMoment"],
+    "texture_scales": ["3"],
+    "correlation_metrics": ["Correlation", "Manders", "Overlap"]
+  },
+  "forbidden_shortcut_patterns": [
+    "Brightfield",
+    "HighZBF",
+    "LowZBF",
+    "Phase",
+    "DPC",
+    "Overlay",
+    "Illum",
+    "Location_",
+    "AreaShape_Center_",
+    "BoundingBoxMinimum_",
+    "BoundingBoxMaximum_",
+    "AreaShape_Orientation",
+    "CenterMassIntensity_",
+    "MaxIntensity_X",
+    "MaxIntensity_Y",
+    "Number_Object_Number",
+    "ObjectNumber",
+    "Parent_",
+    "Children_",
+    "ExecutionTime",
+    "Metadata_"
+  ],
+  "allowed_cp_channels": ["DNA", "ER", "RNA", "AGP", "Mito"],
+  "allowed_cp_compartments": ["Nuclei", "Cells", "Cytoplasm"],
+  "allowed_cp_families": [
+    "AreaShape",
+    "Intensity",
+    "RadialDistribution",
+    "Granularity",
+    "Texture",
+    "Correlation"
+  ],
+  "normalization": {
+    "primary_track": "track_softmad_c1_rational",
+    "mad_scale_factor": 1.4826,
+    "variance_floor_iqr_frac": 0.05,
+    "variance_floor_rel_med": 1e-6,
+    "variance_floor_abs": 1e-8,
+    "tail_cutoff_c": 5.0,
+    "max_allowed_abs_z": 8.5,
+    "secondary_track": "track_wRIN"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "n_raw_ensembl_genes": 33000,
+  "n_expressed_all_genes": 28835,
+  "n_unmapped_expressed": 5383,
+  "unmapped_expressed_frac": 0.1867,
+  "sex_mt_expressed_removed": 974,
+  "n_expressed_autosomal_symbols": 22478,
+  "donor_sex_marker_audit_fpkm": {
+    "XIST": {
+      "mut_mean_fpkm": 223.38,
+      "wt_mean_fpkm": 35.04
+    }
+  },
+  "autosomal_pca_pc1_var_explained": 0.5629,
+  "autosomal_pca_linearly_separable": true,
+  "eb_limma_trend": {
+    "eb_d0": 11.5559,
+    "eb_d0_infinite": false,
+    "eb_s0_sq_median": 0.046802,
+    "df_resid": 4.0
+  },
+  "n_autosomal_degs_fdr010_lfc05": 3077,
+  "n_up": 1422,
+  "n_down": 1655,
+  "l1000_lm_978_sig_overlap": 92,
+  "l1000_bing_10174_sig_overlap": 1184,
+  "autosomal_clear_lysosomal_module": {
+    "n_in_set_autosomal": 56,
+    "n_detected": 55,
+    "mean_log2fc": -0.2161,
+    "median_t": -0.4232,
+    "n_sig_up": 1,
+    "n_sig_down": 3,
+    "mwu_p_twosided": 0.030756102888903403
+  },
+  "autosomal_oxphos_mitocarta_module": {
+    "n_in_set_autosomal": 58,
+    "n_detected": 57,
+    "mean_log2fc": -0.0073,
+    "median_t": -0.1895,
+    "n_sig_up": 1,
+    "n_sig_down": 0,
+    "mwu_p_twosided": 0.704944964786124
+  },
+  "preregistered_cmap_queries_sha256": "1d2f8a7e1d0492ebd7cce3ae4bbe72b1637d406fdd1a31b396b14de372841d4c",
+  "gate_0_5_verdict": "PASS"
+}

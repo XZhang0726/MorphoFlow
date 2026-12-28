@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use MorphoFlow-Pre or its harmonized benchmarks in your research, please cite this software repository."
+type: software
+title: "MorphoFlow-Pre: Air-gapped multimodal flow matching defines cross-lineage transfer limits and hypotheses in NLRP7-mutant iPSCs"
+version: "1.0.0"
+license: MIT
+repository-code: "https://github.com/XZhang0726/MorphoFlow"
+authors:
+  - family-names: "Zhang"
+    given-names: "Xiao"
+    affiliation: "Zhejiang Chinese Medical University, Hangzhou, Zhejiang, China"
+keywords:
+  - virtual cell
+  - conditional flow matching
+  - optimal transport
+  - Cell Painting
+  - single-cell morphological profiling
+  - split conformal prediction
+  - cross-lineage generalization
+  - NLRP7
+  - induced pluripotent stem cells
+  - recurrent hydatidiform mole

@@ -1,0 +1,2226 @@
+{
+  "created_at": "2026-12-28T17:11:02+0800",
+  "elapsed_sec": 169.36,
+  "reproducibility_metadata": {
+    "script_reference": "phase4/run_endogenous_ipsc_gate41_and_cccp.py",
+    "n_plates": 10,
+    "n_boot_ow_refit": 1000,
+    "p_min_resolution": 0.001998,
+    "prior_frozen_n_boot_ow_refit": 200,
+    "prior_frozen_p_min_resolution": 0.00995,
+    "point_estimate_parity_max_abs_dmed_diff": 0.0,
+    "point_estimate_parity_max_abs_w1_diff": 0.0
+  },
+  "plates": {
+    "20250605_P2_TMRM": {
+      "elapsed_sec": 39.68,
+      "n_wt": 18738,
+      "n_r693q": 12278,
+      "n_wt_fov": 25,
+      "n_r693q_fov": 25,
+      "inference_unit": "fov_within_single_well",
+      "smd_max_overlap": 0.0003,
+      "overlap_neff_ctrl": 16663.7,
+      "overlap_neff_trt": 11492.0,
+      "axes": {
+        "NucArea": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": 0.0903,
+            "ci95_lo": 0.0113,
+            "ci95_hi": 0.1778,
+            "w1": 0.1274,
+            "p_boot": 0.035964,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": 0.0866,
+            "ci95_lo": 0.0117,
+            "ci95_hi": 0.1691,
+            "w1": 0.1098,
+            "p_boot": 0.033966,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": 4.0214,
+            "ci95_lo": 0.5027,
+            "ci95_hi": 8.0429,
+            "w1": 8.0116,
+            "p_boot": 0.025974,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "NucEcc": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": 0.0429,
+            "ci95_lo": 0.0088,
+            "ci95_hi": 0.0779,
+            "w1": 0.0489,
+            "p_boot": 0.02997,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": 0.0428,
+            "ci95_lo": 0.0059,
+            "ci95_hi": 0.0799,
+            "w1": 0.058,
+            "p_boot": 0.021978,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": 0.0062,
+            "ci95_lo": 0.0007,
+            "ci95_hi": 0.0106,
+            "w1": 0.007,
+            "p_boot": 0.025974,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "NucSol": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": -0.1544,
+            "ci95_lo": -0.2175,
+            "ci95_hi": -0.0922,
+            "w1": 0.1712,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": -0.1545,
+            "ci95_lo": -0.2099,
+            "ci95_hi": -0.0828,
+            "w1": 0.134,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": -0.0018,
+            "ci95_lo": -0.0025,
+            "ci95_hi": -0.0011,
+            "w1": 0.0021,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "TMRM": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": 0.0577,
+            "ci95_lo": -0.0444,
+            "ci95_hi": 0.1582,
+            "w1": 0.09,
+            "p_boot": 0.277722,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": 0.0601,
+            "ci95_lo": -0.048,
+            "ci95_hi": 0.1566,
+            "w1": 0.0804,
+            "p_boot": 0.27972,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": 0.023,
+            "ci95_lo": -0.0179,
+            "ci95_hi": 0.0603,
+            "w1": 0.0361,
+            "p_boot": 0.297702,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        }
+      }
+    },
+    "20250605_P3_Mito": {
+      "elapsed_sec": 40.44,
+      "n_wt": 15728,
+      "n_r693q": 12134,
+      "n_wt_fov": 25,
+      "n_r693q_fov": 25,
+      "inference_unit": "fov_within_single_well",
+      "smd_max_overlap": 0.000357,
+      "overlap_neff_ctrl": 14817.5,
+      "overlap_neff_trt": 11602.5,
+      "axes": {
+        "NucArea": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": -0.2376,
+            "ci95_lo": -0.3293,
+            "ci95_hi": -0.1581,
+            "w1": 0.2166,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": -0.2406,
+            "ci95_lo": -0.3327,
+            "ci95_hi": -0.1548,
+            "w1": 0.2083,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": -10.5563,
+            "ci95_lo": -14.5777,
+            "ci95_hi": -7.0375,
+            "w1": 9.2752,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "NucEcc": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": -0.0379,
+            "ci95_lo": -0.1022,
+            "ci95_hi": 0.0124,
+            "w1": 0.0438,
+            "p_boot": 0.161838,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": -0.0374,
+            "ci95_lo": -0.0942,
+            "ci95_hi": 0.0148,
+            "w1": 0.0435,
+            "p_boot": 0.163836,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": -0.0054,
+            "ci95_lo": -0.0146,
+            "ci95_hi": 0.002,
+            "w1": 0.0063,
+            "p_boot": 0.191808,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "NucSol": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": -0.0735,
+            "ci95_lo": -0.1255,
+            "ci95_hi": -0.0122,
+            "w1": 0.109,
+            "p_boot": 0.017982,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": -0.0749,
+            "ci95_lo": -0.1269,
+            "ci95_hi": -0.0138,
+            "w1": 0.0734,
+            "p_boot": 0.021978,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": -0.0009,
+            "ci95_lo": -0.0017,
+            "ci95_hi": -0.0001,
+            "w1": 0.0014,
+            "p_boot": 0.013986,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "PeriMito": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": -0.2255,
+            "ci95_lo": -0.4241,
+            "ci95_hi": -0.046,
+            "w1": 0.4601,
+            "p_boot": 0.011988,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": -0.2373,
+            "ci95_lo": -0.4412,
+            "ci95_hi": -0.0599,
+            "w1": 0.2748,
+            "p_boot": 0.013986,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": -0.0947,
+            "ci95_lo": -0.1788,
+            "ci95_hi": -0.0212,
+            "w1": 0.2237,
+            "p_boot": 0.017982,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "MitoContrast": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": -0.305,
+            "ci95_lo": -0.539,
+            "ci95_hi": -0.0869,
+            "w1": 0.548,
+            "p_boot": 0.007992,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": -0.3212,
+            "ci95_lo": -0.5511,
+            "ci95_hi": -0.0892,
+            "w1": 0.3114,
+            "p_boot": 0.00999,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": -0.1642,
+            "ci95_lo": -0.2945,
+            "ci95_hi": -0.0504,
+            "w1": 0.2847,
+            "p_boot": 0.00999,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "MitoEntropy": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": -0.1741,
+            "ci95_lo": -0.3077,
+            "ci95_hi": -0.0153,
+            "w1": 0.2219,
+            "p_boot": 0.035964,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": -0.173,
+            "ci95_lo": -0.3231,
+            "ci95_hi": -0.0204,
+            "w1": 0.1895,
+            "p_boot": 0.025974,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": -0.0885,
+            "ci95_lo": -0.1607,
+            "ci95_hi": -0.0102,
+            "w1": 0.109,
+            "p_boot": 0.033966,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        }
+      }
+    },
+    "20250605_P4_Lyso": {
+      "elapsed_sec": 40.04,
+      "n_wt": 15245,
+      "n_r693q": 19918,
+      "n_wt_fov": 25,
+      "n_r693q_fov": 25,
+      "inference_unit": "fov_within_single_well",
+      "smd_max_overlap": 0.000214,
+      "overlap_neff_ctrl": 15092.9,
+      "overlap_neff_trt": 19577.5,
+      "axes": {
+        "NucArea": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": 0.0596,
+            "ci95_lo": 0.0,
+            "ci95_hi": 0.1194,
+            "w1": 0.0773,
+            "p_boot": 0.063936,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": 0.0597,
+            "ci95_lo": 0.0,
+            "ci95_hi": 0.1327,
+            "w1": 0.0696,
+            "p_boot": 0.067932,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": 2.5134,
+            "ci95_lo": 0.0,
+            "ci95_hi": 5.5295,
+            "w1": 4.0666,
+            "p_boot": 0.053946,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "NucEcc": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": -0.0358,
+            "ci95_lo": -0.0666,
+            "ci95_hi": -0.0061,
+            "w1": 0.0373,
+            "p_boot": 0.01998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": -0.0353,
+            "ci95_lo": -0.0596,
+            "ci95_hi": -0.006,
+            "w1": 0.04,
+            "p_boot": 0.023976,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": -0.0052,
+            "ci95_lo": -0.0096,
+            "ci95_hi": -0.0007,
+            "w1": 0.0054,
+            "p_boot": 0.021978,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "NucSol": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": 0.0024,
+            "ci95_lo": -0.0467,
+            "ci95_hi": 0.0462,
+            "w1": 0.0359,
+            "p_boot": 1.0,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": 0.0019,
+            "ci95_lo": -0.0415,
+            "ci95_hi": 0.0448,
+            "w1": 0.0246,
+            "p_boot": 0.963037,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": 0.0,
+            "ci95_lo": -0.0006,
+            "ci95_hi": 0.0006,
+            "w1": 0.0005,
+            "p_boot": 1.0,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "PeriLyso": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": 0.071,
+            "ci95_lo": -0.0068,
+            "ci95_hi": 0.1524,
+            "w1": 0.1028,
+            "p_boot": 0.075924,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": 0.0712,
+            "ci95_lo": -0.014,
+            "ci95_hi": 0.1491,
+            "w1": 0.1108,
+            "p_boot": 0.07992,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": 0.0416,
+            "ci95_lo": -0.0026,
+            "ci95_hi": 0.0834,
+            "w1": 0.062,
+            "p_boot": 0.075924,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        }
+      }
+    },
+    "20250605_P5_JC1_CCCP": {
+      "elapsed_sec": 42.09,
+      "n_wt": 13290,
+      "n_r693q": 18123,
+      "n_wt_fov": 25,
+      "n_r693q_fov": 25,
+      "inference_unit": "fov_within_single_well",
+      "smd_max_overlap": 0.000166,
+      "overlap_neff_ctrl": 12980.4,
+      "overlap_neff_trt": 17303.5,
+      "axes": {
+        "NucArea": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": -0.0575,
+            "ci95_lo": -0.1265,
+            "ci95_hi": 0.0,
+            "w1": 0.0572,
+            "p_boot": 0.075924,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": -0.0606,
+            "ci95_lo": -0.1335,
+            "ci95_hi": 0.0,
+            "w1": 0.0519,
+            "p_boot": 0.075924,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": -2.5134,
+            "ci95_lo": -5.5295,
+            "ci95_hi": 0.0,
+            "w1": 2.583,
+            "p_boot": 0.071928,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "NucEcc": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": 0.0692,
+            "ci95_lo": 0.027,
+            "ci95_hi": 0.1131,
+            "w1": 0.0796,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": 0.0776,
+            "ci95_lo": 0.0314,
+            "ci95_hi": 0.1174,
+            "w1": 0.0839,
+            "p_boot": 0.003996,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": 0.0099,
+            "ci95_lo": 0.0043,
+            "ci95_hi": 0.0157,
+            "w1": 0.0114,
+            "p_boot": 0.003996,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "NucSol": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": -0.0011,
+            "ci95_lo": -0.0504,
+            "ci95_hi": 0.0455,
+            "w1": 0.0281,
+            "p_boot": 0.987013,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": -0.0012,
+            "ci95_lo": -0.052,
+            "ci95_hi": 0.0537,
+            "w1": 0.0168,
+            "p_boot": 1.0,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": -0.0,
+            "ci95_lo": -0.0007,
+            "ci95_hi": 0.0007,
+            "w1": 0.0004,
+            "p_boot": 0.985015,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "JC1_LogRG": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": 0.2483,
+            "ci95_lo": 0.085,
+            "ci95_hi": 0.4148,
+            "w1": 0.1838,
+            "p_boot": 0.005994,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": 0.2372,
+            "ci95_lo": 0.0846,
+            "ci95_hi": 0.4076,
+            "w1": 0.2123,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": 0.1867,
+            "ci95_lo": 0.0647,
+            "ci95_hi": 0.309,
+            "w1": 0.1382,
+            "p_boot": 0.003996,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "JC1_Red": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": 0.0429,
+            "ci95_lo": -0.1154,
+            "ci95_hi": 0.2225,
+            "w1": 0.0911,
+            "p_boot": 0.599401,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": 0.0446,
+            "ci95_lo": -0.1168,
+            "ci95_hi": 0.244,
+            "w1": 0.077,
+            "p_boot": 0.605395,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": 0.0277,
+            "ci95_lo": -0.0779,
+            "ci95_hi": 0.145,
+            "w1": 0.0653,
+            "p_boot": 0.649351,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "JC1_Green": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": -0.218,
+            "ci95_lo": -0.3493,
+            "ci95_hi": -0.0457,
+            "w1": 0.1786,
+            "p_boot": 0.015984,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": -0.2088,
+            "ci95_lo": -0.3424,
+            "ci95_hi": -0.0499,
+            "w1": 0.1768,
+            "p_boot": 0.013986,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": -0.0978,
+            "ci95_lo": -0.1606,
+            "ci95_hi": -0.0245,
+            "w1": 0.0806,
+            "p_boot": 0.007992,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        }
+      }
+    },
+    "20250605_P6_JC1": {
+      "elapsed_sec": 46.19,
+      "n_wt": 21246,
+      "n_r693q": 15597,
+      "n_wt_fov": 25,
+      "n_r693q_fov": 25,
+      "inference_unit": "fov_within_single_well",
+      "smd_max_overlap": 0.000398,
+      "overlap_neff_ctrl": 20005.7,
+      "overlap_neff_trt": 14827.3,
+      "axes": {
+        "NucArea": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": 0.1319,
+            "ci95_lo": 0.077,
+            "ci95_hi": 0.2092,
+            "w1": 0.1748,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": 0.1289,
+            "ci95_lo": 0.074,
+            "ci95_hi": 0.2064,
+            "w1": 0.1543,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": 6.0322,
+            "ci95_lo": 3.5188,
+            "ci95_hi": 9.5509,
+            "w1": 9.9202,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "NucEcc": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": -0.0819,
+            "ci95_lo": -0.1224,
+            "ci95_hi": -0.047,
+            "w1": 0.0729,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": -0.0771,
+            "ci95_lo": -0.1112,
+            "ci95_hi": -0.0437,
+            "w1": 0.0725,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": -0.0114,
+            "ci95_lo": -0.0165,
+            "ci95_hi": -0.0067,
+            "w1": 0.0101,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "NucSol": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": -0.0912,
+            "ci95_lo": -0.1287,
+            "ci95_hi": -0.0518,
+            "w1": 0.0735,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": -0.0901,
+            "ci95_lo": -0.1251,
+            "ci95_hi": -0.0535,
+            "w1": 0.0667,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": -0.0011,
+            "ci95_lo": -0.0016,
+            "ci95_hi": -0.0006,
+            "w1": 0.001,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "JC1_LogRG": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": 0.2675,
+            "ci95_lo": 0.1377,
+            "ci95_hi": 0.4035,
+            "w1": 0.2478,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": 0.2552,
+            "ci95_lo": 0.124,
+            "ci95_hi": 0.3991,
+            "w1": 0.2418,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": 0.1345,
+            "ci95_lo": 0.0695,
+            "ci95_hi": 0.2066,
+            "w1": 0.1246,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "JC1_Red": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": 0.013,
+            "ci95_lo": -0.1356,
+            "ci95_hi": 0.2049,
+            "w1": 0.1204,
+            "p_boot": 0.917083,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": 0.0141,
+            "ci95_lo": -0.153,
+            "ci95_hi": 0.2044,
+            "w1": 0.1057,
+            "p_boot": 0.867133,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": 0.0069,
+            "ci95_lo": -0.0715,
+            "ci95_hi": 0.1128,
+            "w1": 0.0692,
+            "p_boot": 0.979021,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "JC1_Green": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": -0.1181,
+            "ci95_lo": -0.2806,
+            "ci95_hi": 0.0488,
+            "w1": 0.2467,
+            "p_boot": 0.201798,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": -0.118,
+            "ci95_lo": -0.2791,
+            "ci95_hi": 0.042,
+            "w1": 0.182,
+            "p_boot": 0.15984,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": -0.0403,
+            "ci95_lo": -0.0941,
+            "ci95_hi": 0.0181,
+            "w1": 0.0867,
+            "p_boot": 0.175824,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        }
+      }
+    },
+    "20250613_P21_Calcein": {
+      "elapsed_sec": 169.22,
+      "n_wt": 141644,
+      "n_r693q": 62920,
+      "n_wt_fov": 102,
+      "n_r693q_fov": 102,
+      "inference_unit": "multi_well_replicate",
+      "smd_max_overlap": 0.000488,
+      "overlap_neff_ctrl": 78938.2,
+      "overlap_neff_trt": 48706.7,
+      "axes": {
+        "NucArea": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": 0.1627,
+            "ci95_lo": 0.0576,
+            "ci95_hi": 0.2781,
+            "w1": 0.1661,
+            "p_boot": 0.007992,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": 0.1597,
+            "ci95_lo": 0.0524,
+            "ci95_hi": 0.2819,
+            "w1": 0.1585,
+            "p_boot": 0.013986,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": 7.0375,
+            "ci95_lo": 2.0107,
+            "ci95_hi": 11.5617,
+            "w1": 6.8712,
+            "p_boot": 0.005994,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "NucEcc": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": 0.0669,
+            "ci95_lo": -0.0157,
+            "ci95_hi": 0.1426,
+            "w1": 0.0598,
+            "p_boot": 0.103896,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": 0.0657,
+            "ci95_lo": -0.0113,
+            "ci95_hi": 0.1421,
+            "w1": 0.0664,
+            "p_boot": 0.101898,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": 0.0112,
+            "ci95_lo": -0.0027,
+            "ci95_hi": 0.0248,
+            "w1": 0.01,
+            "p_boot": 0.107892,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "NucSol": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": -0.0255,
+            "ci95_lo": -0.0692,
+            "ci95_hi": 0.017,
+            "w1": 0.0411,
+            "p_boot": 0.255744,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": -0.0258,
+            "ci95_lo": -0.0688,
+            "ci95_hi": 0.019,
+            "w1": 0.035,
+            "p_boot": 0.26973,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": -0.0003,
+            "ci95_lo": -0.0009,
+            "ci95_hi": 0.0003,
+            "w1": 0.0006,
+            "p_boot": 0.221778,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "CalceinAM": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": -0.4603,
+            "ci95_lo": -0.7406,
+            "ci95_hi": -0.2302,
+            "w1": 0.4978,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": -0.4258,
+            "ci95_lo": -0.6847,
+            "ci95_hi": -0.197,
+            "w1": 0.4014,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": -0.2232,
+            "ci95_lo": -0.3762,
+            "ci95_hi": -0.1179,
+            "w1": 0.2512,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        }
+      }
+    },
+    "20250613_P22_MitoSOX": {
+      "elapsed_sec": 140.49,
+      "n_wt": 111232,
+      "n_r693q": 61013,
+      "n_wt_fov": 108,
+      "n_r693q_fov": 108,
+      "inference_unit": "multi_well_replicate",
+      "smd_max_overlap": 0.000314,
+      "overlap_neff_ctrl": 99309.5,
+      "overlap_neff_trt": 56349.9,
+      "axes": {
+        "NucArea": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": 0.3303,
+            "ci95_lo": 0.2283,
+            "ci95_hi": 0.4221,
+            "w1": 0.3099,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": 0.329,
+            "ci95_lo": 0.2376,
+            "ci95_hi": 0.421,
+            "w1": 0.293,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": 12.567,
+            "ci95_lo": 9.0483,
+            "ci95_hi": 16.0858,
+            "w1": 12.5555,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "NucEcc": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": 0.105,
+            "ci95_lo": 0.0342,
+            "ci95_hi": 0.1557,
+            "w1": 0.0897,
+            "p_boot": 0.005994,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": 0.1019,
+            "ci95_lo": 0.0367,
+            "ci95_hi": 0.1572,
+            "w1": 0.0993,
+            "p_boot": 0.003996,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": 0.016,
+            "ci95_lo": 0.0055,
+            "ci95_hi": 0.0235,
+            "w1": 0.0137,
+            "p_boot": 0.003996,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "NucSol": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": -0.0832,
+            "ci95_lo": -0.1167,
+            "ci95_hi": -0.0523,
+            "w1": 0.1074,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": -0.0893,
+            "ci95_lo": -0.1182,
+            "ci95_hi": -0.0503,
+            "w1": 0.0898,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": -0.0011,
+            "ci95_lo": -0.0015,
+            "ci95_hi": -0.0007,
+            "w1": 0.0014,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "MitoSOX": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": -0.3953,
+            "ci95_lo": -0.5506,
+            "ci95_hi": -0.1959,
+            "w1": 0.2301,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": -0.3681,
+            "ci95_lo": -0.5208,
+            "ci95_hi": -0.177,
+            "w1": 0.2623,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": -0.3523,
+            "ci95_lo": -0.4961,
+            "ci95_hi": -0.1896,
+            "w1": 0.2085,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        }
+      }
+    },
+    "20250618_P33_EdU": {
+      "elapsed_sec": 49.2,
+      "n_wt": 1364,
+      "n_r693q": 47320,
+      "n_wt_fov": 79,
+      "n_r693q_fov": 79,
+      "inference_unit": "fov_within_single_well",
+      "smd_max_overlap": 0.002408,
+      "overlap_neff_ctrl": 916.0,
+      "overlap_neff_trt": 1315.8,
+      "axes": {
+        "NucArea": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": -0.152,
+            "ci95_lo": -0.2618,
+            "ci95_hi": -0.0257,
+            "w1": 0.1819,
+            "p_boot": 0.01998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": -0.1201,
+            "ci95_lo": -0.2332,
+            "ci95_hi": -0.0207,
+            "w1": 0.1884,
+            "p_boot": 0.021978,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": -15.0804,
+            "ci95_lo": -25.1341,
+            "ci95_hi": -2.0107,
+            "w1": 27.7747,
+            "p_boot": 0.021978,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "NucEcc": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": 0.0185,
+            "ci95_lo": -0.1028,
+            "ci95_hi": 0.1489,
+            "w1": 0.0562,
+            "p_boot": 0.757243,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": 0.0218,
+            "ci95_lo": -0.1071,
+            "ci95_hi": 0.1492,
+            "w1": 0.0664,
+            "p_boot": 0.739261,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": 0.003,
+            "ci95_lo": -0.0176,
+            "ci95_hi": 0.0258,
+            "w1": 0.0092,
+            "p_boot": 0.739261,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "NucSol": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": 0.3404,
+            "ci95_lo": 0.2067,
+            "ci95_hi": 0.4686,
+            "w1": 0.3676,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": 0.3341,
+            "ci95_lo": 0.1823,
+            "ci95_hi": 0.4644,
+            "w1": 0.3035,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": 0.006,
+            "ci95_lo": 0.0035,
+            "ci95_hi": 0.0081,
+            "w1": 0.0066,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "EdU": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": -0.4016,
+            "ci95_lo": -0.6239,
+            "ci95_hi": -0.1562,
+            "w1": 0.308,
+            "p_boot": 0.003996,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": -0.4127,
+            "ci95_lo": -0.6451,
+            "ci95_hi": -0.1703,
+            "w1": 0.3255,
+            "p_boot": 0.005994,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": -0.3316,
+            "ci95_lo": -0.5261,
+            "ci95_hi": -0.1358,
+            "w1": 0.2565,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        }
+      }
+    },
+    "20250618_P34_MitoLyso": {
+      "elapsed_sec": 47.4,
+      "n_wt": 1024,
+      "n_r693q": 32089,
+      "n_wt_fov": 68,
+      "n_r693q_fov": 73,
+      "inference_unit": "fov_within_single_well",
+      "smd_max_overlap": 0.00646,
+      "overlap_neff_ctrl": 762.5,
+      "overlap_neff_trt": 1354.3,
+      "axes": {
+        "NucArea": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": 0.2258,
+            "ci95_lo": 0.0628,
+            "ci95_hi": 0.3516,
+            "w1": 0.2555,
+            "p_boot": 0.011988,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": 0.2736,
+            "ci95_lo": 0.0491,
+            "ci95_hi": 0.4172,
+            "w1": 0.2091,
+            "p_boot": 0.017982,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": 13.0697,
+            "ci95_lo": 4.0184,
+            "ci95_hi": 21.1126,
+            "w1": 17.9223,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "NucEcc": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": 0.4088,
+            "ci95_lo": 0.2621,
+            "ci95_hi": 0.5299,
+            "w1": 0.3236,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": 0.3893,
+            "ci95_lo": 0.2398,
+            "ci95_hi": 0.5482,
+            "w1": 0.3552,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": 0.0767,
+            "ci95_lo": 0.0456,
+            "ci95_hi": 0.0983,
+            "w1": 0.0607,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "NucSol": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": 0.0575,
+            "ci95_lo": -0.0878,
+            "ci95_hi": 0.207,
+            "w1": 0.1496,
+            "p_boot": 0.45954,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": 0.064,
+            "ci95_lo": -0.1099,
+            "ci95_hi": 0.2539,
+            "w1": 0.0851,
+            "p_boot": 0.44955,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": 0.0009,
+            "ci95_lo": -0.0014,
+            "ci95_hi": 0.0033,
+            "w1": 0.0025,
+            "p_boot": 0.465534,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "PeriMito": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": -0.7043,
+            "ci95_lo": -0.8657,
+            "ci95_hi": -0.4838,
+            "w1": 0.6528,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": -0.697,
+            "ci95_lo": -0.8319,
+            "ci95_hi": -0.5058,
+            "w1": 0.688,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": -0.6098,
+            "ci95_lo": -0.7412,
+            "ci95_hi": -0.4206,
+            "w1": 0.5628,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "MitoContrast": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": -0.7357,
+            "ci95_lo": -0.9938,
+            "ci95_hi": -0.4782,
+            "w1": 0.5966,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": -0.6647,
+            "ci95_lo": -0.8705,
+            "ci95_hi": -0.4329,
+            "w1": 0.6058,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": -0.7231,
+            "ci95_lo": -0.9685,
+            "ci95_hi": -0.475,
+            "w1": 0.5871,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "MitoEntropy": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": -0.2443,
+            "ci95_lo": -0.4292,
+            "ci95_hi": -0.0483,
+            "w1": 0.5083,
+            "p_boot": 0.025974,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": -0.2521,
+            "ci95_lo": -0.4361,
+            "ci95_hi": -0.0577,
+            "w1": 0.3374,
+            "p_boot": 0.015984,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": -0.1318,
+            "ci95_lo": -0.2342,
+            "ci95_hi": -0.0183,
+            "w1": 0.2494,
+            "p_boot": 0.023976,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "PeriLyso": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": 1.3387,
+            "ci95_lo": 0.8748,
+            "ci95_hi": 1.8869,
+            "w1": 1.2872,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": 0.5433,
+            "ci95_lo": 0.3111,
+            "ci95_hi": 0.8004,
+            "w1": 0.8474,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": 0.8977,
+            "ci95_lo": 0.5561,
+            "ci95_hi": 1.2668,
+            "w1": 0.8692,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        }
+      }
+    },
+    "20250618_P35_Caspase3": {
+      "elapsed_sec": 33.82,
+      "n_wt": 6079,
+      "n_r693q": 18337,
+      "n_wt_fov": 73,
+      "n_r693q_fov": 73,
+      "inference_unit": "fov_within_single_well",
+      "smd_max_overlap": 0.000331,
+      "overlap_neff_ctrl": 5811.7,
+      "overlap_neff_trt": 14590.9,
+      "axes": {
+        "NucArea": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": 0.1338,
+            "ci95_lo": 0.0585,
+            "ci95_hi": 0.2088,
+            "w1": 0.1329,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": 0.142,
+            "ci95_lo": 0.0698,
+            "ci95_hi": 0.2195,
+            "w1": 0.1219,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": 7.0375,
+            "ci95_lo": 3.0161,
+            "ci95_hi": 11.059,
+            "w1": 6.8624,
+            "p_boot": 0.003996,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "NucEcc": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": 0.0059,
+            "ci95_lo": -0.0534,
+            "ci95_hi": 0.0598,
+            "w1": 0.012,
+            "p_boot": 0.869131,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": 0.0071,
+            "ci95_lo": -0.0434,
+            "ci95_hi": 0.0482,
+            "w1": 0.0139,
+            "p_boot": 0.839161,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": 0.0009,
+            "ci95_lo": -0.0087,
+            "ci95_hi": 0.008,
+            "w1": 0.0018,
+            "p_boot": 0.907093,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "NucSol": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": 0.1957,
+            "ci95_lo": 0.1305,
+            "ci95_hi": 0.2764,
+            "w1": 0.2022,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": 0.2364,
+            "ci95_lo": 0.1786,
+            "ci95_hi": 0.328,
+            "w1": 0.1841,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": 0.0033,
+            "ci95_lo": 0.0021,
+            "ci95_hi": 0.0044,
+            "w1": 0.0034,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        },
+        "Caspase3": {
+          "overlap_local8d_softmad_b1000": {
+            "delta_med": 0.8049,
+            "ci95_lo": 0.6482,
+            "ci95_hi": 0.9719,
+            "w1": 0.6942,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_wrin_b1000": {
+            "delta_med": 0.9059,
+            "ci95_lo": 0.7498,
+            "ci95_hi": 1.0311,
+            "w1": 0.7161,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          },
+          "overlap_local8d_raw_physical_b1000": {
+            "delta_med": 1.1193,
+            "ci95_lo": 0.8892,
+            "ci95_hi": 1.3467,
+            "w1": 1.0318,
+            "p_boot": 0.001998,
+            "n_boot_valid": 1000,
+            "p_min_resolution": 0.001998
+          }
+        }
+      }
+    }
+  },
+  "b200_vs_b1000_softmad_summary": {
+    "20250605_P2_TMRM": {
+      "NucArea": {
+        "delta_med": 0.0903,
+        "b200_ci95": [
+          0.011,
+          0.1892
+        ],
+        "b200_p": 0.0597,
+        "b1000_ci95": [
+          0.0113,
+          0.1778
+        ],
+        "b1000_p": 0.035964
+      },
+      "NucEcc": {
+        "delta_med": 0.0429,
+        "b200_ci95": [
+          0.0142,
+          0.0775
+        ],
+        "b200_p": 0.0398,
+        "b1000_ci95": [
+          0.0088,
+          0.0779
+        ],
+        "b1000_p": 0.02997
+      },
+      "NucSol": {
+        "delta_med": -0.1544,
+        "b200_ci95": [
+          -0.2256,
+          -0.1042
+        ],
+        "b200_p": 0.01,
+        "b1000_ci95": [
+          -0.2175,
+          -0.0922
+        ],
+        "b1000_p": 0.001998
+      },
+      "TMRM": {
+        "delta_med": 0.0577,
+        "b200_ci95": [
+          -0.0579,
+          0.1781
+        ],
+        "b200_p": 0.2587,
+        "b1000_ci95": [
+          -0.0444,
+          0.1582
+        ],
+        "b1000_p": 0.277722
+      }
+    },
+    "20250605_P3_Mito": {
+      "NucArea": {
+        "delta_med": -0.2376,
+        "b200_ci95": [
+          -0.3195,
+          -0.1678
+        ],
+        "b200_p": 0.01,
+        "b1000_ci95": [
+          -0.3293,
+          -0.1581
+        ],
+        "b1000_p": 0.001998
+      },
+      "NucEcc": {
+        "delta_med": -0.0379,
+        "b200_ci95": [
+          -0.1045,
+          0.0202
+        ],
+        "b200_p": 0.2289,
+        "b1000_ci95": [
+          -0.1022,
+          0.0124
+        ],
+        "b1000_p": 0.161838
+      },
+      "NucSol": {
+        "delta_med": -0.0735,
+        "b200_ci95": [
+          -0.1225,
+          -0.0131
+        ],
+        "b200_p": 0.0199,
+        "b1000_ci95": [
+          -0.1255,
+          -0.0122
+        ],
+        "b1000_p": 0.017982
+      },
+      "PeriMito": {
+        "delta_med": -0.2255,
+        "b200_ci95": [
+          -0.426,
+          -0.0542
+        ],
+        "b200_p": 0.01,
+        "b1000_ci95": [
+          -0.4241,
+          -0.046
+        ],
+        "b1000_p": 0.011988
+      },
+      "MitoContrast": {
+        "delta_med": -0.305,
+        "b200_ci95": [
+          -0.53,
+          -0.1035
+        ],
+        "b200_p": 0.01,
+        "b1000_ci95": [
+          -0.539,
+          -0.0869
+        ],
+        "b1000_p": 0.007992
+      },
+      "MitoEntropy": {
+        "delta_med": -0.1741,
+        "b200_ci95": [
+          -0.3017,
+          -0.0151
+        ],
+        "b200_p": 0.0498,
+        "b1000_ci95": [
+          -0.3077,
+          -0.0153
+        ],
+        "b1000_p": 0.035964
+      }
+    },
+    "20250605_P4_Lyso": {
+      "NucArea": {
+        "delta_med": 0.0596,
+        "b200_ci95": [
+          -0.0003,
+          0.1087
+        ],
+        "b200_p": 0.1095,
+        "b1000_ci95": [
+          0.0,
+          0.1194
+        ],
+        "b1000_p": 0.063936
+      },
+      "NucEcc": {
+        "delta_med": -0.0358,
+        "b200_ci95": [
+          -0.0649,
+          -0.0005
+        ],
+        "b200_p": 0.0498,
+        "b1000_ci95": [
+          -0.0666,
+          -0.0061
+        ],
+        "b1000_p": 0.01998
+      },
+      "NucSol": {
+        "delta_med": 0.0024,
+        "b200_ci95": [
+          -0.0478,
+          0.0445
+        ],
+        "b200_p": 1.0,
+        "b1000_ci95": [
+          -0.0467,
+          0.0462
+        ],
+        "b1000_p": 1.0
+      },
+      "PeriLyso": {
+        "delta_med": 0.071,
+        "b200_ci95": [
+          -0.0099,
+          0.1535
+        ],
+        "b200_p": 0.0796,
+        "b1000_ci95": [
+          -0.0068,
+          0.1524
+        ],
+        "b1000_p": 0.075924
+      }
+    },
+    "20250605_P5_JC1_CCCP": {
+      "NucArea": {
+        "delta_med": -0.0575,
+        "b200_ci95": [
+          -0.1215,
+          0.0115
+        ],
+        "b200_p": 0.1194,
+        "b1000_ci95": [
+          -0.1265,
+          0.0
+        ],
+        "b1000_p": 0.075924
+      },
+      "NucEcc": {
+        "delta_med": 0.0692,
+        "b200_ci95": [
+          0.0312,
+          0.1063
+        ],
+        "b200_p": 0.01,
+        "b1000_ci95": [
+          0.027,
+          0.1131
+        ],
+        "b1000_p": 0.001998
+      },
+      "NucSol": {
+        "delta_med": -0.0011,
+        "b200_ci95": [
+          -0.0488,
+          0.0443
+        ],
+        "b200_p": 0.8856,
+        "b1000_ci95": [
+          -0.0504,
+          0.0455
+        ],
+        "b1000_p": 0.987013
+      },
+      "JC1_LogRG": {
+        "delta_med": 0.2483,
+        "b200_ci95": [
+          0.0804,
+          0.4148
+        ],
+        "b200_p": 0.01,
+        "b1000_ci95": [
+          0.085,
+          0.4148
+        ],
+        "b1000_p": 0.005994
+      },
+      "JC1_Red": {
+        "delta_med": 0.0429,
+        "b200_ci95": [
+          -0.1027,
+          0.2269
+        ],
+        "b200_p": 0.6368,
+        "b1000_ci95": [
+          -0.1154,
+          0.2225
+        ],
+        "b1000_p": 0.599401
+      },
+      "JC1_Green": {
+        "delta_med": -0.218,
+        "b200_ci95": [
+          -0.3406,
+          -0.04
+        ],
+        "b200_p": 0.0299,
+        "b1000_ci95": [
+          -0.3493,
+          -0.0457
+        ],
+        "b1000_p": 0.015984
+      }
+    },
+    "20250605_P6_JC1": {
+      "NucArea": {
+        "delta_med": 0.1319,
+        "b200_ci95": [
+          0.077,
+          0.21
+        ],
+        "b200_p": 0.01,
+        "b1000_ci95": [
+          0.077,
+          0.2092
+        ],
+        "b1000_p": 0.001998
+      },
+      "NucEcc": {
+        "delta_med": -0.0819,
+        "b200_ci95": [
+          -0.1233,
+          -0.0429
+        ],
+        "b200_p": 0.01,
+        "b1000_ci95": [
+          -0.1224,
+          -0.047
+        ],
+        "b1000_p": 0.001998
+      },
+      "NucSol": {
+        "delta_med": -0.0912,
+        "b200_ci95": [
+          -0.1283,
+          -0.0557
+        ],
+        "b200_p": 0.01,
+        "b1000_ci95": [
+          -0.1287,
+          -0.0518
+        ],
+        "b1000_p": 0.001998
+      },
+      "JC1_LogRG": {
+        "delta_med": 0.2675,
+        "b200_ci95": [
+          0.1377,
+          0.3996
+        ],
+        "b200_p": 0.01,
+        "b1000_ci95": [
+          0.1377,
+          0.4035
+        ],
+        "b1000_p": 0.001998
+      },
+      "JC1_Red": {
+        "delta_med": 0.013,
+        "b200_ci95": [
+          -0.1348,
+          0.2097
+        ],
+        "b200_p": 0.9652,
+        "b1000_ci95": [
+          -0.1356,
+          0.2049
+        ],
+        "b1000_p": 0.917083
+      },
+      "JC1_Green": {
+        "delta_med": -0.1181,
+        "b200_ci95": [
+          -0.2893,
+          0.0692
+        ],
+        "b200_p": 0.2488,
+        "b1000_ci95": [
+          -0.2806,
+          0.0488
+        ],
+        "b1000_p": 0.201798
+      }
+    },
+    "20250613_P21_Calcein": {
+      "NucArea": {
+        "delta_med": 0.1627,
+        "b200_ci95": [
+          0.0573,
+          0.2727
+        ],
+        "b200_p": 0.0199,
+        "b1000_ci95": [
+          0.0576,
+          0.2781
+        ],
+        "b1000_p": 0.007992
+      },
+      "NucEcc": {
+        "delta_med": 0.0669,
+        "b200_ci95": [
+          -0.0099,
+          0.1387
+        ],
+        "b200_p": 0.1095,
+        "b1000_ci95": [
+          -0.0157,
+          0.1426
+        ],
+        "b1000_p": 0.103896
+      },
+      "NucSol": {
+        "delta_med": -0.0255,
+        "b200_ci95": [
+          -0.0672,
+          0.0171
+        ],
+        "b200_p": 0.2886,
+        "b1000_ci95": [
+          -0.0692,
+          0.017
+        ],
+        "b1000_p": 0.255744
+      },
+      "CalceinAM": {
+        "delta_med": -0.4603,
+        "b200_ci95": [
+          -0.7553,
+          -0.2302
+        ],
+        "b200_p": 0.01,
+        "b1000_ci95": [
+          -0.7406,
+          -0.2302
+        ],
+        "b1000_p": 0.001998
+      }
+    },
+    "20250613_P22_MitoSOX": {
+      "NucArea": {
+        "delta_med": 0.3303,
+        "b200_ci95": [
+          0.2264,
+          0.4292
+        ],
+        "b200_p": 0.01,
+        "b1000_ci95": [
+          0.2283,
+          0.4221
+        ],
+        "b1000_p": 0.001998
+      },
+      "NucEcc": {
+        "delta_med": 0.105,
+        "b200_ci95": [
+          0.037,
+          0.152
+        ],
+        "b200_p": 0.0199,
+        "b1000_ci95": [
+          0.0342,
+          0.1557
+        ],
+        "b1000_p": 0.005994
+      },
+      "NucSol": {
+        "delta_med": -0.0832,
+        "b200_ci95": [
+          -0.1174,
+          -0.0556
+        ],
+        "b200_p": 0.01,
+        "b1000_ci95": [
+          -0.1167,
+          -0.0523
+        ],
+        "b1000_p": 0.001998
+      },
+      "MitoSOX": {
+        "delta_med": -0.3953,
+        "b200_ci95": [
+          -0.5701,
+          -0.2026
+        ],
+        "b200_p": 0.01,
+        "b1000_ci95": [
+          -0.5506,
+          -0.1959
+        ],
+        "b1000_p": 0.001998
+      }
+    },
+    "20250618_P33_EdU": {
+      "NucArea": {
+        "delta_med": -0.152,
+        "b200_ci95": [
+          -0.2608,
+          -0.0154
+        ],
+        "b200_p": 0.0199,
+        "b1000_ci95": [
+          -0.2618,
+          -0.0257
+        ],
+        "b1000_p": 0.01998
+      },
+      "NucEcc": {
+        "delta_med": 0.0185,
+        "b200_ci95": [
+          -0.0944,
+          0.1601
+        ],
+        "b200_p": 0.6866,
+        "b1000_ci95": [
+          -0.1028,
+          0.1489
+        ],
+        "b1000_p": 0.757243
+      },
+      "NucSol": {
+        "delta_med": 0.3404,
+        "b200_ci95": [
+          0.2126,
+          0.4663
+        ],
+        "b200_p": 0.01,
+        "b1000_ci95": [
+          0.2067,
+          0.4686
+        ],
+        "b1000_p": 0.001998
+      },
+      "EdU": {
+        "delta_med": -0.4016,
+        "b200_ci95": [
+          -0.6084,
+          -0.1594
+        ],
+        "b200_p": 0.01,
+        "b1000_ci95": [
+          -0.6239,
+          -0.1562
+        ],
+        "b1000_p": 0.003996
+      }
+    },
+    "20250618_P34_MitoLyso": {
+      "NucArea": {
+        "delta_med": 0.2258,
+        "b200_ci95": [
+          0.0516,
+          0.3332
+        ],
+        "b200_p": 0.0199,
+        "b1000_ci95": [
+          0.0628,
+          0.3516
+        ],
+        "b1000_p": 0.011988
+      },
+      "NucEcc": {
+        "delta_med": 0.4088,
+        "b200_ci95": [
+          0.2545,
+          0.5267
+        ],
+        "b200_p": 0.01,
+        "b1000_ci95": [
+          0.2621,
+          0.5299
+        ],
+        "b1000_p": 0.001998
+      },
+      "NucSol": {
+        "delta_med": 0.0575,
+        "b200_ci95": [
+          -0.0892,
+          0.2358
+        ],
+        "b200_p": 0.4876,
+        "b1000_ci95": [
+          -0.0878,
+          0.207
+        ],
+        "b1000_p": 0.45954
+      },
+      "PeriMito": {
+        "delta_med": -0.7043,
+        "b200_ci95": [
+          -0.8636,
+          -0.4875
+        ],
+        "b200_p": 0.01,
+        "b1000_ci95": [
+          -0.8657,
+          -0.4838
+        ],
+        "b1000_p": 0.001998
+      },
+      "MitoContrast": {
+        "delta_med": -0.7357,
+        "b200_ci95": [
+          -0.9904,
+          -0.4795
+        ],
+        "b200_p": 0.01,
+        "b1000_ci95": [
+          -0.9938,
+          -0.4782
+        ],
+        "b1000_p": 0.001998
+      },
+      "MitoEntropy": {
+        "delta_med": -0.2443,
+        "b200_ci95": [
+          -0.3962,
+          -0.0745
+        ],
+        "b200_p": 0.0199,
+        "b1000_ci95": [
+          -0.4292,
+          -0.0483
+        ],
+        "b1000_p": 0.025974
+      },
+      "PeriLyso": {
+        "delta_med": 1.3387,
+        "b200_ci95": [
+          0.8051,
+          1.8641
+        ],
+        "b200_p": 0.01,
+        "b1000_ci95": [
+          0.8748,
+          1.8869
+        ],
+        "b1000_p": 0.001998
+      }
+    },
+    "20250618_P35_Caspase3": {
+      "NucArea": {
+        "delta_med": 0.1338,
+        "b200_ci95": [
+          0.0575,
+          0.2019
+        ],
+        "b200_p": 0.01,
+        "b1000_ci95": [
+          0.0585,
+          0.2088
+        ],
+        "b1000_p": 0.001998
+      },
+      "NucEcc": {
+        "delta_med": 0.0059,
+        "b200_ci95": [
+          -0.0548,
+          0.0615
+        ],
+        "b200_p": 0.9055,
+        "b1000_ci95": [
+          -0.0534,
+          0.0598
+        ],
+        "b1000_p": 0.869131
+      },
+      "NucSol": {
+        "delta_med": 0.1957,
+        "b200_ci95": [
+          0.1347,
+          0.2714
+        ],
+        "b200_p": 0.01,
+        "b1000_ci95": [
+          0.1305,
+          0.2764
+        ],
+        "b1000_p": 0.001998
+      },
+      "Caspase3": {
+        "delta_med": 0.8049,
+        "b200_ci95": [
+          0.6665,
+          0.9669
+        ],
+        "b200_p": 0.01,
+        "b1000_ci95": [
+          0.6482,
+          0.9719
+        ],
+        "b1000_p": 0.001998
+      }
+    }
+  }
+}

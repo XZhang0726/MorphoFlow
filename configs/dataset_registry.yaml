@@ -1,0 +1,123 @@
+# MorphoFlow-Pre — Phase 0 Master Dataset Registry
+# Default local storage root is `./data`; override at runtime via the
+# `MORPHOFLOW_DATA_ROOT` environment variable (or edit `storage_root` below).
+
+storage_root: ./data
+scratch_tmp: ./data/scratch_tmp
+target_lean_budget_gb: 60.0
+target_full_budget_gb: 115.0
+
+tier1_single_cell:
+  cpg0000_cpjump1:
+    description: "CPJUMP1 pilot (U2OS + A549 matched CRISPR, ORF, Compound; single-cell SQLite streamed to ZSTD Parquet)"
+    s3_base: "https://cellpainting-gallery.s3.amazonaws.com"
+    backend_prefix: "cpg0000-jump-pilot/source_4/workspace/backend/2020_11_04_CPJUMP1/"
+    metadata_prefix: "cpg0000-jump-pilot/source_4/workspace/metadata/"
+    platemaps_prefix: "cpg0000-jump-pilot/source_4/workspace/metadata/platemaps/2020_11_04_CPJUMP1/"
+    profiles_prefix: "cpg0000-jump-pilot/source_4/workspace/profiles/2020_11_04_CPJUMP1/"
+    cell_lines: ["U2OS", "A549"]
+    um_per_px: 0.598  # Opera Phenix 20x water NA 1.0 bin 2 (verify against fov_w_px in SQLite)
+    n_plates_total: 51
+    stage1a_plates: 12  # Stratified U2OS + A549 across CRISPR, ORF, Compound
+    stage1b_plates: 51
+    persistent_dir: "tier1_single_cell/cpg0000_cpjump1"
+
+  cpg0004_lincs_sc:
+    description: "LINCS A549 48hr batch1 (1,571 Drug Repurposing Hub compounds x 6 doses; single-cell SQLite streamed to ZSTD Parquet)"
+    s3_base: "https://cellpainting-gallery.s3.amazonaws.com"
+    backend_prefix: "cpg0004-lincs/broad/workspace/backend/2016_04_01_a549_48hr_batch1/"
+    platemaps_prefix: "cpg0004-lincs/broad/workspace/metadata/platemaps/2016_04_01_a549_48hr_batch1/"
+    cell_lines: ["A549"]
+    um_per_px: 0.656  # ImageXpress Micro 20x bin 2 (0.328 at bin 1; verified vs Image_Width)
+    n_plates_total: 136
+    stage1a_plates: 32
+    stage1b_plates: 136
+    persistent_dir: "tier1_single_cell/cpg0004_lincs_sc"
+
+  cell_health_sc:
+    description: "Cell Health (A549, ES2, HCC44; 54 target genes x 2 sgRNAs; 15 single-cell SQLite plates + 336 well assays)"
+    github_media_repo: "https://media.githubusercontent.com/media/broadinstitute/cell-health/master"
+    github_raw_repo: "https://raw.githubusercontent.com/broadinstitute/cell-health/master"
+    figshare_article_id: 9995672
+    cell_lines: ["A549", "ES2", "HCC44"]
+    um_per_px: 0.656
+    persistent_dir: "tier1_single_cell/cell_health_sc"
+
+tier2_well_level:
+  cpg0016_jump_assembled:
+    description: "JUMP-CP assembled multi-center U2OS profiles (DUAL TRACK: pre-sphering interpretable MAD + Harmony latent)"
+    profile_index_url: "https://raw.githubusercontent.com/jump-cellpainting/datasets/main/manifests/profile_index.json"
+    metadata_repo: "https://raw.githubusercontent.com/jump-cellpainting/datasets/main/metadata"
+    metadata_files:
+      - "plate.csv.gz"
+      - "well.csv.gz"
+      - "compound.csv.gz"
+      - "crispr.csv.gz"
+      - "orf.csv.gz"
+    profiles_presphering:
+      crispr: "https://cellpainting-gallery.s3.amazonaws.com/cpg0016-jump/source_all/workspace/profiles_assembled/CRISPR/v1.0b/profiles_wellpos_var_mad_int.parquet"
+      orf: "https://cellpainting-gallery.s3.amazonaws.com/cpg0016-jump/source_all/workspace/profiles_assembled/ORF/v1.0b/profiles_wellpos_var_mad_int.parquet"
+      compound: "https://cellpainting-gallery.s3.amazonaws.com/cpg0016-jump/source_all/workspace/profiles_assembled/COMPOUND/v1.0/profiles_var_mad_int.parquet"
+    profiles_harmony_latent:
+      crispr: "https://cellpainting-gallery.s3.amazonaws.com/cpg0016-jump/source_all/workspace/profiles_assembled/CRISPR/v1.0b/profiles_wellpos_var_mad_int_featselect_harmony_PCA_corrected.parquet"
+      orf: "https://cellpainting-gallery.s3.amazonaws.com/cpg0016-jump/source_all/workspace/profiles_assembled/ORF/v1.0b/profiles_wellpos_var_mad_int_featselect_harmony.parquet"
+      compound: "https://cellpainting-gallery.s3.amazonaws.com/cpg0016-jump/source_all/workspace/profiles_assembled/COMPOUND/v1.0/profiles_var_mad_int_featselect_harmony.parquet"
+    persistent_dir: "tier2_well_level/cpg0016_jump_assembled"
+
+  cpg0004_lincs_well:
+    description: "LINCS A549 Cell Painting well-level profiles (MORPHOLOGY ONLY; L1000 isolated in airgapped_eval_only/)"
+    s3_base: "https://cellpainting-gallery.s3.amazonaws.com"
+    s3_profiles_prefix: "cpg0004-lincs/broad/workspace/profiles/2016_04_01_a549_48hr_batch1/"
+    consensus_modz_url: "https://raw.githubusercontent.com/broadinstitute/lincs-cell-painting/master/consensus/2016_04_01_a549_48hr_batch1/2016_04_01_a549_48hr_batch1_consensus_modz_dmso.csv.gz"
+    persistent_dir: "tier2_well_level/cpg0004_lincs_well"
+
+  rxrx3_core_huvec:
+    description: "RxRx3-core primary non-cancer HUVEC well-level embeddings (LOCO Track B ONLY; NEVER mixed into Tier 1 CP)"
+    hf_dataset: "recursionpharma/rxrx3-core"
+    cell_lines: ["HUVEC"]
+    persistent_dir: "tier2_well_level/rxrx3_core_huvec"
+
+tier3_priors:
+  depmap:
+    figshare_24q2: 25880521
+    figshare_24q4: 27993248
+    quarantined_cell_lines:
+      - "A549"
+      - "ES2"
+      - "HCC44"
+      - "U2OS"
+      - "HELA"
+      - "HELAS3"
+      - "HUVEC"
+    # Verified DepMap ModelIDs (ES2=ACH-000906, HCC44=ACH-000667)
+    quarantined_depmap_ids:
+      - "ACH-000681"  # A549
+      - "ACH-000906"  # ES2
+      - "ACH-000667"  # HCC44
+      - "ACH-000364"  # U2OS
+      - "ACH-001086"  # HeLa (preventive non-benchmark exclusion)
+      - "ACH-003012"  # A549CRAFKD (engineered CRAF-knockdown A549 derivative in DepMap 24Q4)
+    persistent_dir_24q4: "tier3_priors/depmap_24q4_quarantined"
+    persistent_dir_24q2: "tier3_priors/depmap_24q2_quarantined"
+
+  repurposing_hub:
+    url: "https://s3.amazonaws.com/data.clue.io/repurposing/downloads/repurposing_drugs_20200324.txt"
+    samples_url: "https://s3.amazonaws.com/data.clue.io/repurposing/downloads/repurposing_samples_20200324.txt"
+    persistent_dir: "tier3_priors/repurposing_hub"
+
+  hgnc:
+    complete_set_url: "https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt"
+    persistent_dir: "manifests/entity_maps"
+
+# STRICT L1000 AIR-GAP ISOLATION: Completely outside tier1/tier2/tier3!
+# ZERO files under airgapped_eval_only/ may EVER be read by MorphoFlow-Pre training loaders.
+airgapped_eval_only:
+  root_dir: "airgapped_eval_only"
+  lincs_l1000:
+    persistent_dir: "airgapped_eval_only/lincs_l1000"
+    gene_info_url: "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE92nnn/GSE92742/suppl/GSE92742_Broad_LINCS_gene_info.txt.gz"
+    level4_a549_url: "https://media.githubusercontent.com/media/broadinstitute/lincs-profiling-complementarity/5091585bde14c33d6819fa6b494e352a064fbeb4/1.Data-exploration/Profiles_level4/L1000/L1000_lvl4_cpd_replicate_datasets/L1000_level4_cpd_replicates.csv.gz"
+  gse309480_rna:
+    persistent_dir: "airgapped_eval_only/gse309480_rna"
+    fpkm_url: "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE309nnn/GSE309480/suppl/GSE309480_FPKM_all_samples.txt.gz"
+    series_matrix_url: "https://ftp.ncbi.nlm.nih.gov/geo/series/GSE309nnn/GSE309480/matrix/GSE309480_series_matrix.txt.gz"

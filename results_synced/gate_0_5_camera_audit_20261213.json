@@ -1,0 +1,45 @@
+{
+  "generated_at": "2026-12-13T18:12:12+08:00",
+  "script": "phase0/audit_gse309480_power.py::_camera_competitive_test",
+  "implementation": "Python competitive CAMERA following Wu & Smyth (2012) / Bioconductor limma::camera (QR-orthogonalized residuals, df = min(df_resid, G - 2) = 4)",
+  "note": "Standalone reproducible CAMERA audit executed against current HGNC symbol table (22,494 vs historical 22,478 expressed autosomal symbols; identical 3,077 autosomal DEGs, PC1 56.29%, and CLEAR/OXPHOS detected gene counts 55/57) without modifying the archived 2026-11-26 gate_0_5_audit.json snapshot.",
+  "input_fpkm_file": "GSE309480_FPKM_all_samples.txt.gz",
+  "n_expressed_autosomal_symbols": 22494,
+  "pca_top_n_variable_genes": 2000,
+  "autosomal_pca_pc1_var_explained": 0.5629,
+  "eb_limma_trend": {
+    "eb_d0": 11.5546,
+    "eb_d0_infinite": false,
+    "eb_s0_sq_median": 0.046906,
+    "df_resid": 4.0
+  },
+  "n_autosomal_degs_fdr010_lfc05": 3077,
+  "autosomal_clear_lysosomal_module": {
+    "n_in_set_autosomal": 56,
+    "n_detected": 55,
+    "mean_log2fc": -0.2161,
+    "median_t": -0.4232,
+    "n_sig_up": 1,
+    "n_sig_down": 3,
+    "mwu_p_twosided": 0.03077540617999621,
+    "camera_rho_bar": 0.0647,
+    "camera_vif": 4.4954,
+    "camera_t": -1.0645,
+    "camera_df": 4.0,
+    "camera_p_twosided": 0.3471
+  },
+  "autosomal_oxphos_mitocarta_module": {
+    "n_in_set_autosomal": 58,
+    "n_detected": 57,
+    "mean_log2fc": -0.0073,
+    "median_t": -0.1895,
+    "n_sig_up": 1,
+    "n_sig_down": 0,
+    "mwu_p_twosided": 0.7054486755271299,
+    "camera_rho_bar": 0.3456,
+    "camera_vif": 20.3535,
+    "camera_t": -0.0667,
+    "camera_df": 4.0,
+    "camera_p_twosided": 0.95
+  }
+}

@@ -1,0 +1,21 @@
+# Core runtime dependencies for MorphoFlow-Pre
+# For lightweight CPU-only verification (no GPU required), install PyTorch first via:
+#   pip install --index-url https://download.pytorch.org/whl/cpu "torch>=2.1"
+#   pip install -r requirements.txt
+
+torch>=2.1
+numpy>=1.24
+scipy>=1.11
+pandas>=2.0
+pyarrow>=14.0
+scikit-learn>=1.3
+pyyaml>=6.0
+matplotlib>=3.8
+openpyxl>=3.1
+
+# Optional development & testing:
+#   pip install ".[dev]"        # pytest>=7.4, ruff>=0.4, rdkit
+# Optional chemistry & protein prior extraction (Stage 0 / Phase 4):
+#   pip install ".[chemistry]"  # rdkit, transformers
+# Optional raw 16-bit microscopy segmentation (Phase 4 endogenous iPSC):
+#   pip install ".[imaging]"    # cellpose, tifffile, scikit-image, opencv-python-headless

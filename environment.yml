@@ -1,0 +1,27 @@
+name: morphoflow-pre
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip>=24.0
+  - numpy>=1.24
+  - scipy>=1.11
+  - pandas>=2.0
+  - pyarrow>=14.0
+  - scikit-learn>=1.3
+  - pyyaml>=6.0
+  - matplotlib>=3.8
+  - openpyxl>=3.1
+  - pytest>=7.4
+  - pip:
+      # Installs PyTorch; for CPU-only machines without CUDA, alternatively run:
+      # pip install --index-url https://download.pytorch.org/whl/cpu "torch>=2.1"
+      - torch>=2.1
+      # Optional extras (uncomment if running Stage-0 prior extraction or raw 16-bit Cellpose segmentation):
+      # - rdkit
+      # - transformers
+      # - cellpose
+      # - tifffile
+      # - scikit-image
+      # - opencv-python-headless
